@@ -1,0 +1,457 @@
+.header-cc {
+    width: 100%;
+    height: 500px;
+    background: rgb(86, 43, 128);
+    background-image: url(futura-img/inner-bg1.svg), url(futura-img/inner-bg2.svg);
+
+
+    background-position-x: left, right;
+    background-position-y: top, bottom;
+    background-repeat: no-repeat, no-repeat;
+}
+
+.sec-1-cc {
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.row-sec1-cc {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+.cc-logo-div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.logo-cc {
+    height: 220px;
+    transition: transform;
+}
+
+.logo-cc:hover {
+
+    transform: scale(1.1);
+    transition-timing-function: ease;
+
+
+
+
+}
+
+.logo-cc::view-transition {}
+
+.row-right-cc1 {
+    background-image: url(codingclub-img/form-bg.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: rgb(86, 43, 128);
+    border-radius: 18px;
+    width: 640px;
+    height: 750px;
+}
+
+.form-items-cc {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+.row-left-cc1 {
+    width: 600px;
+}
+
+.h2-right-row {
+    color: white;
+    font-size: 27px;
+    font-family: 'sora-semibold';
+    font-weight: 500;
+    padding-left: 30px;
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+.p-right-row {
+    color: white;
+    font-size: 14px;
+    font-family: 'sora-regular';
+    font-weight: 400;
+    padding-left: 30px;
+    padding-bottom: 20px;
+}
+
+.input-1 {
+    background-color: rgb(254, 254, 255);
+    border: solid;
+    border-color: rgb(86, 43, 128);
+    border-radius: 12px;
+    border-style: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 100px;
+    color: white;
+    font-family: 'sora-regular';
+    font-size: 14px;
+}
+
+.input-2 {
+    background-color: rgb(254, 254, 255);
+    border: solid;
+    border-color: rgb(86, 43, 128);
+    border-radius: 12px;
+    border-style: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 400px;
+    color: white;
+    font-family: 'sora-regular';
+    font-size: 14px;
+
+}
+
+.input-3 {
+    background-color: rgb(254, 254, 255);
+    border: solid;
+    border-color: rgb(86, 43, 128);
+    border-radius: 12px;
+    border-style: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    font-family: 'sora-regular';
+    font-size: 14px;
+    padding-bottom: 50px;
+    width: 558px;
+
+}
+
+.p1-left-cc {
+    font-size: 26px;
+    font-family: 'sora-regular';
+    font-weight: 600;
+    color: rgb(86, 43, 128);
+    line-height: 35px;
+    padding-top: 10px;
+}
+
+.h21-left-cc {
+    font-size: 29px;
+    font-family: 'sora-regular';
+    font-weight: 600;
+    color: rgb(86, 43, 128);
+    background-image: url(codingclub-img/mission.png);
+    background-repeat: no-repeat;
+    padding-left: 50px;
+    padding-bottom: 20px;
+
+}
+
+.h22-left-cc {
+    font-size: 29px;
+    font-family: 'sora-regular';
+    font-weight: 600;
+    color: rgb(86, 43, 128);
+    background-image: url(codingclub-img/vision.png);
+    background-repeat: no-repeat;
+    padding-left: 50px;
+    padding-bottom: 20px;
+    margin-top: 40px;
+
+
+
+
+}
+
+.p2-left-cc {
+    font-family: 'sora-regular';
+    font-size: 16px;
+    font-weight: 400;
+    color: rgb(94, 94, 94);
+    line-height: 24px;
+    padding-bottom: 30px;
+    word-spacing: 4px;
+}
+
+.div1-h2-p {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    border-bottom: 0.2px;
+    border-bottom: solid;
+    border-bottom-color: rgb(126, 126, 126);
+}
+
+.submit-form {
+    background-image: url(futura-img/arrow-blue.svg);
+    background-repeat: no-repeat;
+    background-position: 92% 50%;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 20px;
+    padding-right: 43px;
+    border: solid;
+    border-color: rgb(255, 255, 255);
+    background-color: white;
+    border-radius: 16px;
+    font-size: 16px;
+    font-family: 'sora-regular';
+    text-decoration: none;
+    color: rgb(86, 43, 128);
+
+
+}
+.submit-form:hover{
+    background-color: rgb(86, 43, 128);
+    color: white;
+    background-image:url(futura-img/arrow.svg) ;
+}
+
+.submit-div {
+    display: flex;
+    justify-content: right;
+    padding-top: 20px;
+    padding-right: 33px;
+
+}
+
+.sec-2-cc {
+    background: rgb(247, 241, 255);
+    padding-top: 70px;
+    padding-bottom: 70px;
+
+}
+
+.h2-head-sec-2 {
+    font-size: 27px;
+    font-family: 'sora-semibold';
+    font-weight: 500;
+    color: rgb(86, 43, 128);
+    padding-top: 20px;
+    padding-bottom: 30px;
+    text-align: center;
+
+}
+
+.row-sec2-cc {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.boxes {
+    width: 310px;
+    height: 350px;
+    background-color: white;
+    border-radius: 16px;
+
+}
+
+.box-img {
+    width: 290px;
+    padding: 10px;
+}
+
+.box-img:hover {
+    transform: scale(1.04);
+    transition-timing-function: ease;
+
+}
+
+.h2-boxes {
+    font-size: 19px;
+    font-family: 'sora-regular';
+    font-weight: 600;
+    color: rgb(86, 43, 128);
+    padding: 10px;
+    padding-top: 0;
+
+}
+
+.p-box-2 {
+    font-size: 14px;
+    font-family: 'sora-regular';
+    font-weight: 400;
+    color: rgb(94, 94, 94);
+    padding: 10px;
+    padding-top: 0;
+    line-height: 22px;
+
+
+}
+
+.join-club {
+    background-image: url(futura-img/arrow-blue.svg);
+    background-repeat: no-repeat;
+    background-position: 92% 50%;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    padding-left: 25px;
+    padding-right: 48px;
+    border: solid;
+    border-radius: 16px;
+    border-color: rgb(86, 43, 128);
+    font-size: 16px;
+    font-family: 'sora-regular';
+    text-decoration: none;
+    color: rgb(86, 43, 128);
+
+}
+
+.join-club:hover {
+    background-image: url(futura-img/arrow.svg);
+    color: white;
+    background-color: rgb(86, 43, 128);
+
+
+}
+
+.join-club-div {
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+
+}
+
+.showcase {
+    margin-top: 70px;
+    margin-bottom: 70px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 3%;
+    padding-right: 30px;
+}
+
+.h2-showcase {
+    text-align: center;
+    font-size: 27px;
+    font-family: 'sora-semibold';
+    font-weight: 500;
+    color: rgb(86, 43, 128);
+
+}
+
+.cc-more {
+    background-image: url(codingclub-img/more-img.svg);
+    background-repeat: no-repeat;
+    background-position: 90% 50%;
+    font-size: 22px;
+    font-family: 'sora-regular';
+    font-weight: 600;
+    color: rgb(94, 94, 94);
+    text-decoration: none;
+    padding: 10px;
+
+}
+
+.img-showcase {
+    width: 350px;
+    height: 233px;
+    border-radius: 18px;
+
+
+}
+
+.img-showcase:hover {
+    transform: scale(1.04);
+    transition-timing-function: ease;
+
+}
+
+.p-showcase {
+    font-size: 18px;
+    font-family: 'sora-regular';
+    font-weight: 500;
+    color: rgb(94, 94, 94);
+    padding: 10px;
+    padding-bottom: 40px;
+    line-height: 22px;
+    text-align: center;
+
+}
+
+.img-row-showcase {
+    display: flex;
+    gap: 50px;
+
+}
+
+.child-r-showcase {
+    display: flex;
+    flex-direction: column;
+    height: 400px;
+}
+
+.img-row {
+    opacity: 1;
+    width: 1872px;
+    transform: translate3d(0px, 0px, 0px);
+    transition: transform 8000ms linear;
+
+}
+.carousel-h{
+    text-align: center;
+    font-size:27px ;
+    font-family: 'sora-semibold';
+    font-weight: 500;
+    color: rgb(86, 43, 128);
+    margin-bottom: 0%;
+
+    
+}
+
+.carousel {
+    margin: 30px auto;
+    margin-bottom: 100px;
+    width: 90%;
+    display: flex;
+    overflow-x: auto;
+    gap: 1em;
+    padding-right: 3em;
+
+
+}
+
+.carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    animation: spin 23s infinite linear;
+
+}
+
+.card {
+    flex: 0 0 5em;
+    height: 2em;
+    padding: 1em;
+    border-radius: .2em;
+    font-size: 3rem;
+    text-align: center;
+    align-content: center;
+    border: solid;
+    border-radius: 26px;
+    border-color: rgba(0, 0, 0, 0.1);
+
+
+}
+
+@keyframes spin {
+    from {
+        translate: 0;
+    }
+
+    to {
+        translate: -100%;
+    }
+}

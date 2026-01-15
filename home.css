@@ -1,0 +1,1293 @@
+@font-face {
+    font-family: 'sora-regular';
+    src: url(fonts/Sora/static/Sora-Regular.ttf);
+}
+
+@font-face {
+    font-family: 'sora-bold';
+    src: url(fonts/Sora/static/Sora-Bold.ttf);
+}
+
+@font-face {
+    font-family: 'sora-extralight';
+    src: url(fonts/Sora/static/Sora-ExtraLight.ttf);
+}
+
+@font-face {
+    font-family: 'sora-medium';
+    src: url(fonts/Sora/static/Sora-Medium.ttf);
+}
+
+@font-face {
+    font-family: 'sora-semibold';
+    src: url(fonts/Sora/static/Sora-SemiBold.ttf);
+}
+
+@font-face {
+    font-family: 'sora-thin';
+    src: url(fonts/Sora/static/Sora-Thin.ttf);
+}
+
+@font-face {
+    font-family: 'sora-light';
+    src: url(fonts/Sora/static/Sora-Light.ttf);
+}
+
+.material-symbols-outlined {
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+}
+
+
+* {
+    margin: 0%;
+    padding: 0%;
+
+}
+
+.banner {
+    background-color: rgb(61, 29, 90);
+    width: 100%;
+    height: 810px;
+}
+
+.logo {
+    width: 233px;
+
+}
+
+.logo:hover {
+    transform: scale(1.04);
+}
+
+.nav {
+    display: flex;
+    padding-top: 50px;
+
+}
+
+.left-div {
+    padding: 0px 60px 0px 40px;
+    margin-right: 40px;
+
+}
+
+.right-div {
+    display: inline-flex;
+    justify-content: flex-end;
+
+    width: 1000px;
+
+}
+
+.first-div {}
+
+.nav-item-div {
+    display: flex;
+
+}
+
+.nav-item {}
+
+.nav-item:hover {
+    color: rgb(254, 171, 1);
+}
+
+.nav-item-1 {
+    text-decoration: none;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'sora-regular';
+    text-transform: capitalize;
+    color: white;
+    width: 200px;
+    padding-right: 20px;
+
+
+}
+
+.nav-item-3 {
+    text-decoration: none;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'sora-regular';
+    text-transform: capitalize;
+    color: white;
+    width: 200px;
+    padding: 0px 20px 0px 20px;
+
+
+}
+
+.nav-item-4 {
+    text-decoration: none;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'sora-regular';
+    text-transform: capitalize;
+    color: white;
+    width: 200px;
+
+
+}
+
+.nav-item-5 {
+    text-decoration: none;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'sora-regular';
+    text-transform: capitalize;
+    color: white;
+    width: 200px;
+    padding: 0px 20px 0px 20px;
+
+
+}
+
+.nav-item-2 {
+    width: 100%;
+    color: white;
+    text-decoration: none;
+    background-image: url(futura-img/down.svg);
+    background-repeat: no-repeat;
+    background-position: 100% 50%;
+    padding-right: 15px;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'sora-regular';
+    text-transform: capitalize;
+
+
+
+}
+
+.nav-item-6 {
+    color: white;
+    text-decoration: none;
+    background-image: url(futura-img/arrow.svg);
+    background-repeat: no-repeat;
+    background-position: 94% 50%;
+    padding-right: 40px;
+    padding-left: 10px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'sora-regular';
+    text-transform: capitalize;
+    border: solid;
+    border-radius: 16px;
+    border-color: rgb(254, 171, 1);
+    background-color: rgb(254, 171, 1);
+
+
+}
+
+.bn-img:hover {
+    transform: scale(1.02);
+    transition-timing-function: ease;
+
+}
+.placed-students:hover{
+     transform: scale(1.01);
+    transition-timing-function: ease;
+
+}
+
+.arrow-down {
+    width: 30px;
+}
+
+.card-list .card-item .card-link {
+    user-select: none;
+    width: 410px;
+    display: block;
+    text-decoration: none;
+    padding-bottom: 20px;
+
+}
+
+.card-list .card-item {}
+
+.card-list .card-link .card {
+    width: 100%;
+    object-fit: cover;
+
+}
+
+.container {
+    display: flex;
+    justify-content: left;
+    width: 410px;
+    height: 500px;
+}
+
+.card {
+
+    animation-name: slidein;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+}
+
+@keyframes slidein {
+    from {
+        transform: translateX(100vw);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0vw);
+        opacity: 1;
+    }
+
+}
+
+.ac-1 {
+    text-decoration: none;
+    border: solid;
+    border-color: rgb(255, 255, 255);
+    border-radius: 14px;
+    color: white;
+    padding: 10px 40px 10px 12px;
+    background-image: url(futura-img/arrow.svg);
+    background-repeat: no-repeat;
+    background-position: 95% 50%;
+    font-size: 17px;
+    font-family: 'sora-regular';
+    font-weight: 500;
+    margin-right: 10px;
+
+
+
+
+}
+
+.ac-1:hover {
+    background-image: url(futura-img/arrow-blue.svg);
+    background-color: white;
+    color: #361457;
+    border: solid;
+}
+
+.ac-2:hover {
+    background-image: url(futura-img/arrow-blue.svg);
+    background-color: white;
+    color: #361457;
+    border: solid;
+
+}
+
+.ac-2 {
+    text-decoration: none;
+    border: solid;
+    border-color: rgb(255, 255, 255);
+    border-radius: 14px;
+    color: white;
+    padding: 10px 40px 10px 12px;
+    background-image: url(futura-img/arrow.svg);
+    background-repeat: no-repeat;
+    background-position: 95% 50%;
+    font-size: 17px;
+    font-family: 'sora-regular';
+    font-weight: 500;
+
+
+
+
+}
+
+.h1-card {
+    color: rgb(254, 171, 1);
+    font-size: 60px;
+    font-family: 'sora-semibold';
+    font-weight: 400;
+}
+
+.h2-card {
+    color: rgb(255, 255, 255);
+    font-size: 23px;
+    font-family: 'sora-semibold';
+    font-weight: 400;
+
+}
+
+
+
+
+
+
+.item-div {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    align-items: center;
+
+}
+
+.item-3-div {
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+}
+
+.sec-home-cs {
+    padding-bottom: 70px;
+    background-image: url(courses-img/bg-arrow.svg);
+    background-repeat: no-repeat;
+    background-position: 100% 100%;
+
+}
+
+.tri-a-home {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.row-cr-home {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 30px;
+    gap: 20px;
+}
+
+.h20-box {
+    font-size: 16px;
+    font-family: 'sora-semibold';
+    font-weight: 500;
+    color: rgb(86, 43, 128);
+    text-transform: capitalize;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+.h3-ss {
+    font-size: 19px;
+    font-family: 'sora-regular';
+    font-weight: 500;
+    text-transform: capitalize;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+
+
+.h2-ss {
+    font-size: 32px;
+    font-family: 'sora-semibold';
+    font-weight: 600;
+    text-transform: capitalize;
+    padding-bottom: 10px;
+    color: rgb(86, 43, 128);
+    text-align: center;
+
+
+}
+
+.p-ss {
+    text-align: center;
+    font-size: 17px;
+    font-family: 'sora-regular';
+    font-weight: 400;
+    padding-bottom: 10px;
+    color: rgba(94, 94, 94, 0.9);
+    line-height: 22px;
+    word-spacing: 1px;
+    padding-bottom: 20px;
+}
+
+.sec-2-home {
+    margin-top: 70px;
+    padding-top: 20px;
+}
+
+.a-bottom-sec2 {
+    border: solid;
+    border-color: rgb(94, 62, 124);
+    border-width: 1px;
+    border-radius: 16px;
+    background-image: url(futura-img/arrow-blue.svg);
+    background-repeat: no-repeat;
+    background-position: 95% 50%;
+    color: rgb(94, 62, 124);
+    padding: 10px 40px 10px 10px;
+    font-size: 16px;
+    font-family: 'sora-regular';
+    font-weight: 400;
+    text-decoration: none;
+
+
+}
+
+.a-bottom-sec2:hover {
+    color: white;
+    background-color: rgb(86, 43, 128);
+    background-image: url(futura-img/arrow.svg);
+
+}
+
+.container-sec-3 {
+    background: rgb(241, 231, 255);
+}
+
+.row-sec-3 {
+    display: flex;
+    padding: 50px 50px 50px 50px;
+    justify-content: center;
+
+}
+
+.sec-div-1 {
+    width: 600px;
+}
+
+.sec-img-2 {
+    width: 400px;
+
+}
+
+.sec-div-3 {
+    width: 600px;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    gap: 30px;
+
+}
+
+.div-3-1 {
+    width: 200px;
+    height: 130px;
+    background-color: white;
+    border-radius: 18px;
+    padding: 8px 0px 5px 15px;
+
+
+
+}
+
+.div-3-2 {}
+
+.div-3-3 {}
+
+.div-3-4 {}
+
+.h3-sec-3 {
+    font-size: 19px;
+    font-family: 'sora-regular';
+    font-weight: 500;
+    padding-bottom: 10px;
+
+}
+
+.h2-sec-3 {
+    font-size: 27px;
+    font-family: 'sora-semibold';
+    font-weight: 600;
+    color: rgb(86, 43, 128);
+    padding-bottom: 10px;
+
+
+}
+
+.p-sec-3 {
+    font-size: 19px;
+    font-family: 'sora-regular';
+    font-weight: 400;
+    padding-bottom: 10px;
+    color: rgba(94, 94, 94, 0.9);
+    line-height: 25px;
+    word-spacing: 1px;
+    padding-bottom: 30px;
+    padding-top: 20px;
+}
+
+.h1-div-bb {
+    font-size: 37px;
+    font-family: 'sora-semibold';
+    font-weight: 400;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    color: rgb(86, 43, 128);
+
+}
+
+.h2-div-bb {
+    font-size: 17px;
+    font-family: 'sora-regular';
+    font-weight: 400;
+    padding-bottom: 10px;
+
+}
+
+.section-4-home {
+    background-image: url(futura-img/bga2.svg);
+    background-repeat: no-repeat;
+    padding-bottom: 20px;
+    margin-bottom: 100px;
+    margin-top: 100px;
+
+
+}
+
+.container-sec-4 {}
+
+.h3-sec-4 {
+    font-size: 19px;
+    font-family: 'sora-regular';
+    font-weight: 500;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+.p-sec-4-home {
+    font-size: 19px;
+    font-family: 'sora-regular';
+    font-weight: 400;
+    padding-bottom: 10px;
+    color: rgba(94, 94, 94, 0.9);
+    line-height: 25px;
+    padding-bottom: 30px;
+    text-align: center;
+
+}
+
+.container-sec-4-home {
+    padding-left: 60px;
+    padding-right: 60px;
+}
+
+.img-div-chart-home {
+    padding-top: 20px;
+    width: 400px;
+    border-radius: 24px;
+    height: 340px;
+    line-height: 20px;
+    background-color: rgb(244, 244, 244);
+    justify-items: center;
+}
+
+.section-4-hm {
+    background-image: url(futura-img/bga2.svg);
+    background-repeat: no-repeat;
+    padding-bottom: 20px;
+    margin-bottom: 100px;
+    padding-top: 20px;
+    margin-top: 100px;
+
+}
+
+.container-sec-4-hm {
+    padding-left: 12px;
+    padding-right: 12px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.h2-sec-4-home {
+    text-align: center;
+    font-size: 29px;
+    font-family: 'sora-bold';
+    font-weight: 700;
+    color: rgb(86, 43, 128);
+    margin-bottom: 20px;
+
+}
+
+.p-sec-4-hm {
+    text-align: center;
+    font-size: 16px;
+    font-family: 'sora-regular';
+    font-weight: 400;
+    color: rgb(94, 94, 94);
+    line-height: 22px;
+    margin-bottom: 40px;
+
+}
+
+.chart-hm {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: space-around;
+    gap: 20px;
+    padding-bottom: 40px;
+}
+
+.img-div-chart-hm {
+    padding-top: 20px;
+    width: 400px;
+    border-radius: 24px;
+    height: 340px;
+    line-height: 20px;
+    background-color: rgb(244, 244, 244);
+    justify-items: center;
+}
+
+.h2-chart-hm {
+    font-size: 18px;
+    font-family: 'sora-semibold';
+    font-weight: 400;
+    color: rgb(86, 43, 128);
+    padding-left: 20px;
+    padding-top: 8px;
+    padding-bottom: 18px;
+}
+
+.p-chart-hm {
+    font-size: 16px;
+    font-family: 'sora-regular';
+    font-weight: 400;
+    line-height: 22px;
+    color: rgb(94, 94, 94);
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+
+}
+
+.img-div-chart-hm {
+    padding-top: 20px;
+    width: 400px;
+    border-radius: 24px;
+    height: 340px;
+    line-height: 20px;
+    background-color: rgb(244, 244, 244);
+    justify-items: center;
+}
+
+.sec3-img-hm {
+    width: 370px;
+    border-radius: 24px;
+}
+
+.h2-chart-hm {
+    font-size: 18px;
+    font-family: 'sora-semibold';
+    font-weight: 400;
+    color: rgb(86, 43, 128);
+    padding-left: 20px;
+    padding-top: 8px;
+    padding-bottom: 18px;
+}
+
+.p-chart-hm {
+    font-size: 16px;
+    font-family: 'sora-regular';
+    font-weight: 400;
+    line-height: 22px;
+    color: rgb(94, 94, 94);
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+
+}
+
+.img-div-chart-hm {
+    padding-top: 20px;
+    width: 400px;
+    border-radius: 24px;
+    height: 340px;
+    line-height: 20px;
+    background-color: rgb(244, 244, 244);
+    justify-items: center;
+}
+
+.sec3-img-hm {
+    width: 370px;
+    border-radius: 24px;
+}
+
+
+
+
+.sec-5-photos-hm {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0px 40px 40px 40px;
+    gap: 10px;
+
+
+}
+
+.a-bottom-sec-4 {
+    border: solid;
+    border-color: rgb(94, 62, 124);
+    border-width: 1px;
+    border-radius: 16px;
+    background-image: url(futura-img/arrow-blue.svg);
+    background-repeat: no-repeat;
+    background-position: 95% 50%;
+    color: rgb(94, 62, 124);
+    padding: 10px 40px 10px 10px;
+    font-size: 16px;
+    font-family: 'sora-regular';
+    font-weight: 400;
+    text-decoration: none;
+
+
+}
+
+.a-bottom-sec-4:hover {
+    background: rgb(86, 43, 128);
+    color: white;
+    background-image: url(futura-img/arrow.svg);
+    background-repeat: no-repeat;
+    background-position: 95% 50%;
+
+}
+
+.a-bottom-sec-4-div {
+    display: flex;
+    justify-content: center;
+}
+
+.h3-sec-5-hm {
+    text-align: center;
+    font-size: 19px;
+    font-family: 'sora-regular';
+    font-weight: 400;
+    padding-bottom: 10px;
+
+}
+
+.h2-sec-5-hm {
+    text-align: center;
+    font-size: 29px;
+    font-family: 'sora-semibold';
+    font-weight: 500;
+    color: rgb(86, 43, 128);
+    word-spacing: 2px;
+    text-transform: capitalize;
+    padding-bottom: 10px;
+
+}
+
+.p-sec-5-hm {
+    text-align: center;
+    font-size: 16px;
+    font-family: 'sora-regular';
+    font-weight: 400;
+    color: rgb(94, 94, 94);
+    line-height: 22px;
+    margin-bottom: 40px;
+    line-height: 22px;
+
+}
+
+.sec-5-img-1 {
+    width: 220px;
+}
+
+.section-6-hm {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-position: 1% 100%;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.banner-6-hm {
+
+    max-width: 1200px;
+    height: 144px;
+    margin: 40px auto;
+    padding: 40px 60px;
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    background-color: rgb(86, 43, 128);
+    position: relative;
+    background-image: url(futura-img/bg04.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+
+
+}
+
+.left-sec-hm {
+    height: auto;
+    width: auto;
+    padding-bottom: 100px;
+
+}
+
+.h2-sec-hm {
+    font-size: 35px;
+    font-weight: 500px;
+    text-transform: capitalize;
+    color: white;
+    word-spacing: 4px;
+    padding-top: 70px;
+    font-family: 'sora-bold';
+}
+
+.p-sec-hm {
+    font-size: 19px;
+    font-weight: 400;
+    padding-top: 10px;
+    padding-bottom: 30px;
+    font-family: 'sora-regular';
+
+}
+
+.a-sec-hm {
+    color: rgb(86, 43, 128);
+    text-decoration: none;
+    font-family: 'sora-regular';
+    font-size: 16px;
+    font-weight: 500;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 40px;
+    background-color: white;
+    border-radius: 16px;
+    background-image: url(futura-img/arrow-blue.svg);
+    background-repeat: no-repeat;
+    background-position: 93% 50%;
+    border: solid;
+}
+
+.a-sec-hm:hover {
+    color: white;
+    background-color: rgb(86, 43, 128);
+    border-color: white;
+    background-image: url(futura-img/arrow.svg);
+}
+
+.right-sec-hm {
+
+    align-content: right;
+
+}
+
+.img-div-hm {
+    display: flex;
+    justify-content: right;
+
+    padding-bottom: 95px;
+
+
+}
+
+.man-img-hm {
+    width: 350px;
+    height: 320px;
+    overflow: visible;
+
+}
+
+.container-sec-5-hm {
+    padding-bottom: 40px;
+}
+
+
+
+
+.footer-1 {
+    padding-top: 95px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(futura-img/footer-bg.svg);
+    width: 100%;
+    padding-bottom: 90px;
+
+}
+
+.footer-2 {
+
+    padding-bottom: 7px;
+    padding-top: 7px;
+    width: 100%;
+    position: absolute;
+    background-color: rgb(54, 18, 89);
+    color: white;
+}
+
+.loc-info {
+    justify-content: space-around;
+    padding-bottom: 30px;
+
+    color: white;
+    display: flex;
+    margin-left: 40px;
+    margin-right: 60px;
+    border-bottom-style: solid;
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(255, 255, 255, 0.29);
+}
+
+.loc-1 {
+    width: 400px;
+    height: 230px;
+
+}
+
+.loc {
+    background-image: url(futura-img/location.svg);
+    background-repeat: no-repeat;
+    padding-left: 45px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    font-family: 'sora-regular';
+
+
+
+
+}
+
+.phone {
+    background-image: url(futura-img/phone.svg);
+    background-repeat: no-repeat;
+    padding-left: 45px;
+    padding-top: 8px;
+    height: 30px;
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'sora-regular';
+
+
+}
+
+.mail {
+    background-image: url(futura-img/email.svg);
+    background-repeat: no-repeat;
+    padding-left: 50px;
+    margin-top: 8px;
+    height: 30px;
+    align-content: center;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'sora-regular';
+
+
+
+}
+
+.kzkc {
+    font-size: 18px;
+    font-weight: 900;
+    padding-bottom: 15px;
+
+}
+
+.loc-2 {
+    width: 400px;
+    height: 230px;
+}
+
+.anchor {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.map {
+    padding-top: 30px;
+    margin-left: 40px;
+    margin-right: 60px;
+
+
+
+}
+
+.row {
+    display: flex;
+    color: white;
+    justify-content: space-between;
+
+}
+
+.first {
+    padding-bottom: 20px;
+    padding-top: 20px;
+
+}
+
+.second {
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+}
+
+.third {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-right: 30px;
+
+}
+
+.first-menu {
+    padding-left: 0%;
+    column-count: 2;
+    line-height: 35px;
+    font-size: 18px;
+    font-weight: 400;
+
+}
+
+.second-menu {
+    padding-left: 0%;
+    font-weight: 400;
+
+    column-count: 3;
+    line-height: 39px;
+    font-size: 18px;
+}
+
+.third-menu {
+
+    font-size: 18px;
+    font-weight: 400;
+    width: 150px;
+
+
+}
+
+
+ul {
+    list-style: none;
+    padding-left: 0%;
+}
+
+li {
+    text-transform: capitalize;
+    font-family: 'sora-regular';
+}
+
+.quick-links {
+    height: 34px;
+    font-size: 25px;
+    font-weight: 400px;
+    font-family: 'sora-regular';
+    padding-bottom: 20px;
+
+}
+
+
+.courses {
+    height: 34px;
+    font-size: 25px;
+    font-weight: 400px;
+    font-family: 'sora-regular';
+    padding-bottom: 20px;
+
+
+
+}
+
+.socials {
+    position: relative;
+    font-size: 25px;
+    font-weight: 400px;
+    font-family: 'sora-regular';
+    padding-bottom: 20px;
+
+}
+
+.li-12 {
+    display: ;
+    list-style-image: none;
+    list-style-type: none;
+    padding-bottom: 10px;
+    text-decoration: none;
+    color: white;
+    text-align: center;
+}
+
+.copyright {
+    text-align: center;
+    word-spacing: 2px;
+    font-family: 'sora-regular';
+    font-size: 14px;
+    font-weight: 100;
+}
+
+.copy {
+    text-decoration: none;
+    color: white;
+}
+
+
+
+
+.contact-form {
+    width: 100%;
+    background: linear-gradient(96.53deg, #562B80 13.35%, #361457 53.47%);
+    position: relative;
+    padding-top: 70px;
+    padding-bottom: 70px;
+
+}
+
+
+.enquire-img {
+    width: 400px;
+    padding-left: 30px;
+    padding-right: 40px;
+    padding-bottom: 30px;
+}
+
+.row-c-form {
+    display: flex;
+}
+
+.form-h {
+    color: white;
+    font-size: 17px;
+    font-weight: 400;
+    font-family: 'sora-regular';
+
+
+}
+
+.h2-form {
+    color: white;
+    font-size: 35px;
+    font-weight: 500;
+    font-family: 'sora-semibold';
+    padding-top: 13px;
+
+
+}
+
+.p-form {
+    color: white;
+    font-size: 17px;
+    font-weight: 400;
+    font-family: 'sora-regular';
+    padding-right: 80px;
+    padding-bottom: 10px;
+
+}
+
+.form-items {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    gap: 40px;
+}
+
+.input-1 {
+    background-color: rgb(86, 43, 128);
+    border: solid;
+    border-color: rgb(86, 43, 128);
+    border-radius: 12px;
+    border-style: none;
+    width: 430px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    color: white;
+    font-family: 'sora-regular';
+    font-size: 14px;
+}
+
+.input-2 {
+    background-color: rgb(86, 43, 128);
+    border: solid;
+    border-color: rgb(86, 43, 128);
+    border-radius: 12px;
+    border-style: none;
+    width: 915px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    color: white;
+    font-family: 'sora-regular';
+    font-size: 14px;
+
+}
+
+.input-3 {
+    background-color: rgb(86, 43, 128);
+    border: solid;
+    border-color: rgb(86, 43, 128);
+    border-radius: 12px;
+    border-style: none;
+    width: 915px;
+    padding-left: 10px;
+    padding-top: 10px;
+    padding-bottom: 100px;
+    color: white;
+    font-family: 'sora-regular';
+    font-size: 14px;
+}
+
+.input-div {}
+
+input::placeholder {
+    color: white;
+    font-size: 15px;
+    font-family: 'sora-regular';
+}
+
+.select {
+    color: rgb(255, 255, 255);
+    background-color: rgb(86, 43, 128);
+    border: solid;
+    border-color: rgb(86, 43, 128);
+    border-radius: 12px;
+    border-style: none;
+    width: 443px;
+    font-family: 'sora-regular';
+    appearance: none;
+    font-size: 15px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+}
+
+.submit-form {
+    background-image: url(futura-img/arrow.svg);
+    background-repeat: no-repeat;
+    background-position: 92% 50%;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 20px;
+    padding-right: 43px;
+    border: solid;
+    border-color: rgb(255, 255, 255);
+    border-radius: 16px;
+    font-size: 16px;
+    color: white;
+    font-family: 'sora-regular';
+    text-decoration: none;
+
+}
+
+.submit-form:hover {
+    background-image: url(futura-img/arrow-blue.svg);
+    color: #562B80;
+    background-color: white;
+    border-color: #562B80;
+
+}
+
+.submit-div {
+    display: flex;
+    width: 100%;
+    justify-content: right;
+    padding-top: 10px;
+    margin-right: 80px;
+}

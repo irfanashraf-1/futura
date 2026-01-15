@@ -1,0 +1,582 @@
+.a123 {
+    color: rgb(254, 171, 1);
+    text-decoration: none;
+}
+
+
+a {
+    text-decoration: none;
+}
+
+.para-12 {
+    font-size: 19px;
+    line-height: 26px;
+    text-size-adjust: 100%;
+    font-weight: 300;
+    color: white;
+    font-family: 'sora-regular';
+
+}
+
+.row-1 {
+    display: flex;
+}
+
+.h2-row-1 {
+    color: rgb(86, 43, 128);
+    font-size: 29px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    font-family: 'sora-bold';
+}
+
+.section-a-1 {
+    position: relative;
+    padding-top: 116px;
+    padding-bottom: 130px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.row-right {
+    padding-left: 40px;
+    padding-top: 60px;
+}
+
+.p-row-1 {
+    color: rgb(94, 94, 94);
+    font-family: 'sora-regular';
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 26px;
+    margin-bottom: 40px;
+}
+
+.img-awin {
+    height: 400px;
+}
+.img-awin:hover{
+    transform: scale(1.02);
+}
+
+.join-a {
+    background-image: url(futura-img/arrow-blue.svg);
+    background-repeat: no-repeat;
+    background-position: 92% 50%;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 20px;
+    padding-right: 43px;
+    border: solid;
+    border-color: rgb(86, 43, 128);
+    border-radius: 16px;
+    font-size: 16px;
+    font-family: 'sora-regular';
+}
+.join-a:hover{
+    background-image: url(futura-img/arrow.svg);
+    color: white;
+    background-color: #562B80;
+}
+
+.row-2 {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 80px;
+    padding-left: 10px;
+    padding-right: 10px;
+
+}
+
+.numbers {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.small-box {
+    background-color: rgb(247, 241, 255);
+    border: solid;
+    border-color: rgb(247, 241, 255);
+    border-radius: 24px;
+    font-size: 14px;
+    font-weight: 400;
+    font-family: 'sora-regular';
+    padding-left: 15px;
+    padding-right: 10px;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    height: 70px;
+    width: 180px;
+
+}
+
+.counter {
+    color: rgb(86, 43, 128);
+    font-size: 32px;
+    font-weight: 400;
+    font-family: 'sora-semibold';
+    line-height: 56px;
+}
+
+.c-counter {
+    color: black;
+    font-size: 15px;
+    font-family: 'sora-regular';
+}
+
+.h2-row-2 {
+    color: rgb(86, 43, 128);
+    font-size: 30px;
+    font-family: 'sora-semibold';
+    font-weight: 500;
+    line-height: 36px;
+    word-spacing: 3px;
+    max-width: 85%;
+
+
+}
+
+.main-1 {
+    display: flex;
+    background: rgb(247, 241, 255);
+    padding: 75px;
+    margin-top: 20px;
+}
+
+.h2-main-1 {
+    color: rgb(86, 43, 128);
+    font-size: 27px;
+    font-family: 'sora-semibold';
+    font-weight: 500;
+    padding-bottom: 20px;
+}
+
+.p-main-1 {
+    font-size: 17px;
+    font-family: 'sora-regular';
+    font-weight: 400;
+    color: rgb(94, 94, 94);
+    padding-right: 30px;
+    padding-bottom: 60px;
+    line-height: 25px;
+}
+
+.main-img {
+    width: 550px;
+    border-radius: 24px;
+}
+.main-img:hover{
+     transform: scale(1.02);
+
+}
+
+.container-sec-a-2 {
+    padding: 75px;
+}
+
+
+.section-a-2 {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.h2-sec-a-2 {
+    text-align: center;
+    color: rgb(86, 43, 128);
+    font-size: 29px;
+    font-family: 'sora-bold';
+    font-weight: 700;
+    text-transform: capitalize;
+
+
+}
+
+.row-sec-a-2 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 35px;
+
+
+}
+
+.section-a-2-img {
+    height: 280px;
+    border-radius: 24px;
+
+}
+.section-a-2-img:hover{
+     transform: scale(1.02);
+}
+
+.section-a-3 {
+    background-image: url(futura-img/bga2.svg);
+    background-repeat: no-repeat;
+    padding-bottom: 20px;
+    margin-bottom: 100px;
+
+}
+
+.container-sec-3 {
+    padding-left: 12px;
+    padding-right: 12px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.title-sec-3 {}
+
+.h2-sec-3 {
+    text-align: center;
+    font-size: 29px;
+    font-family: 'sora-bold';
+    font-weight: 700;
+    color: rgb(86, 43, 128);
+    margin-bottom: 20px;
+
+
+}
+
+.p-sec-3 {
+    text-align: center;
+    font-size: 16px;
+    font-family: 'sora-regular';
+    font-weight: 400;
+    color: rgb(94, 94, 94);
+    line-height: 22px;
+    margin-bottom: 40px;
+
+
+
+}
+
+.sec3-img {
+    width: 370px;
+    border-radius: 24px;
+}
+.sec3-img:hover{
+     transform: scale(1.02);
+}
+
+.chart {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: space-around;
+    gap: 20px;
+
+
+}
+
+.img-div-chart {
+    padding-top: 20px;
+    width: 400px;
+    border-radius: 24px;
+    height: 340px;
+    line-height: 20px;
+    background-color: rgb(244, 244, 244);
+    justify-items: center;
+}
+
+.h2-chart {
+    font-size: 18px;
+    font-family: 'sora-semibold';
+    font-weight: 400;
+    color: rgb(86, 43, 128);
+    padding-left: 20px;
+    padding-top: 8px;
+    padding-bottom: 18px;
+}
+
+.p-chart {
+    font-size: 16px;
+    font-family: 'sora-regular';
+    font-weight: 400;
+    line-height: 22px;
+    color: rgb(94, 94, 94);
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+
+}
+
+.section-a-4 {
+    padding-top: 40px;
+}
+.team-sec{
+    margin-top: 160px;
+    margin-bottom: 130px;
+}
+.head-div-team-sec{
+    text-align: center;
+    margin-left: 50px;
+    margin-right: 50px;
+    padding-bottom: 40px;
+
+}
+
+.h2-team-sec{
+    font-size: 27px;
+    font-family: 'sora-semibold';
+    font-weight: 500;
+    color: rgb(86, 43, 128);
+    padding-bottom: 15px;
+}
+.p-team-sec{
+    font-size: 16px;
+    font-family: 'sora-regular';
+    font-weight: 400;
+        color: rgb(94, 94, 94);
+        line-height: 24px;
+
+
+}
+
+.members-div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+
+}
+
+.team-card {
+    width: 300px;
+    position: relative;
+    display: inline-block;
+    justify-content: center;
+    padding: 15px;
+    border-radius: 24px;
+        background-color: rgb(247, 241, 255);
+
+
+
+}
+
+.team-avatar {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 24px;
+
+
+}
+
+.team-info {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 85px;
+    border-radius: 24px;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+
+}
+.team-info-baby{
+    background-color: #fff;
+    border-radius: 24px;
+    text-align: center;
+    align-content: center;
+    line-height: 24px;
+    width:309px ;
+    height:103px ;
+   
+}
+.h3-team{
+     font-size:18px ;
+    font-family:'sora-semibold' ;
+    font-weight:500 ;
+    color: rgb(86, 43, 128);
+
+
+}
+.p-team{
+    font-size: 14px;
+    font-family:'sora-regular' ;
+    font-weight:400 ;
+    color: rgb(94, 94, 94);
+}
+.contact-form{
+    width: 100%;
+    background: linear-gradient(96.53deg,#562B80 13.35%,#361457 53.47%);
+    position: relative;
+    padding-top: 70px;
+    padding-bottom: 70px;
+
+}
+
+
+.enquire-img{
+    width: 400px;
+    padding-left: 30px;
+    padding-right: 40px;
+    padding-bottom: 30px;
+}
+.enquire-img:hover{
+     transform: scale(1.03);
+    transition-timing-function: ease;
+
+}
+.row-c-form{
+    display: flex;
+}
+
+.form-h{
+    color: white;
+    font-size: 17px;
+    font-weight: 400;
+    font-family: 'sora-regular';
+
+
+}
+.h2-form{
+    color: white;
+    font-size: 35px;
+    font-weight: 500;
+    font-family: 'sora-semibold';
+    padding-top: 13px;
+
+
+}
+.p-form{
+    color: white;
+    font-size: 17px;
+    font-weight: 400;
+    font-family: 'sora-regular';
+    padding-right: 80px;
+    padding-bottom: 10px;
+
+}
+.form-items{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    gap: 40px;
+}
+.input-1{
+    background-color:rgb(86, 43, 128) ;
+    border: solid;
+    border-color:rgb(86, 43, 128) ;
+    border-radius:12px ;
+    border-style: none;
+    width: 430px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    color: white;
+    font-family: 'sora-regular';
+    font-size: 14px;
+}
+.input-2{
+     background-color:rgb(86, 43, 128) ;
+    border: solid;
+    border-color:rgb(86, 43, 128) ;
+    border-radius:12px ;
+    border-style: none;
+    width: 915px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    color: white;
+    font-family: 'sora-regular';
+    font-size: 14px;
+
+}
+.input-3{
+     background-color:rgb(86, 43, 128) ;
+    border: solid;
+    border-color:rgb(86, 43, 128) ;
+    border-radius:12px ;
+    border-style: none;
+    width: 915px;
+    padding-left: 10px;
+    padding-top: 10px;
+    padding-bottom: 100px;
+    color: white;
+    font-family: 'sora-regular';
+    font-size: 14px;
+}
+
+.input-div{
+
+    
+}
+input::placeholder{
+    color: white;
+    font-size: 15px;
+    font-family: 'sora-regular';
+}
+
+.select{
+    color: rgb(255, 255, 255);
+    background-color:rgb(86, 43, 128) ;
+    border: solid;
+    border-color:rgb(86, 43, 128) ;
+    border-radius:12px ;
+    border-style: none;
+    width: 443px;
+    font-family: 'sora-regular';
+    appearance: none;
+    font-size: 15px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+}
+.submit-form{
+     background-image: url(futura-img/arrow.svg);
+    background-repeat: no-repeat;
+    background-position: 92% 50%;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 20px;
+    padding-right: 43px;
+    border: solid;
+    border-color: rgb(255, 255, 255);
+    border-radius: 16px;
+    font-size: 16px;
+    color: white;
+    font-family: 'sora-regular';
+
+}
+.submit-form:hover{
+    background-image:url(futura-img/arrow-blue.svg) ;
+    color: #562B80;
+    background-color: white;
+}
+.submit-div{
+    display: flex;
+    width: 100%;
+    justify-content: right;
+    padding-top: 10px;
+    margin-right: 80px;
+}
+.teamfutura{
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+}
+.teamfutura-img{
+    width: 1470px;
+    
+}
+.footer-ab{
+padding-top: 95px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background:linear-gradient(96.53deg,#361457 13.35%,#23083e  53.47%) ;
+    width: 100%;
+    padding-bottom: 90px;
+}
+
+
+
+
+
+

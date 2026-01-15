@@ -1,0 +1,191 @@
+.head-plc-b {
+    font-size: 76px;
+    font-weight: 500;
+    font-family: 'sora-semibold';
+    color: rgb(254, 171, 1);
+}
+
+.para-plc-b {
+    color: white;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'sora-regular';
+    word-spacing: 4px;
+    line-height: 24px;
+}
+
+.people-sec {
+    margin-top: 140px;
+}
+
+.h2-people-sec {
+    padding-left: 50px;
+    color: rgb(86, 43, 128);
+    font-size: 30px;
+    font-family: 'sora-semibold';
+    font-weight: 500;
+}
+
+
+.placements-img-div {
+    background-image: url(placements-img/image-bg.svg);
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+}
+
+
+.placements-img {}
+.placements-img:hover{
+     transform: scale(1.03);
+    transition-timing-function: ease;
+
+}
+
+.placements-row {
+    padding-top: 50px;
+    justify-content: center;
+    padding-right: 50px;
+    margin-left: 50px;
+    gap: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    padding-bottom: 50px;
+    margin-bottom: 60px;
+
+
+}
+
+.nameboard {
+    background: rgb(241, 231, 255);
+    width: 260px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 24px;
+    text-align: center;
+    line-height: 22px;
+
+}
+
+.plc-name {
+    color: rgb(86, 43, 128);
+    font-size: 16px;
+    font-family: 'sora-semibold';
+    font-weight: 400;
+    text-transform: capitalize;
+
+}
+
+.plc-course {
+    font-size: 12px;
+    font-family: 'sora-regular';
+    font-weight: 400;
+
+}
+
+.plc-company {
+    font-size: 14px;
+    font-family: 'sora-regular';
+    font-weight: 400;
+    color: rgb(94, 94, 94);
+
+}
+
+.row-activities {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.activities-img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+    border-radius: 15px;
+
+
+}
+.activities-img:hover{
+     transform: scale(1.03);
+    transition-timing-function: ease;
+
+}
+
+.activities-img-div {
+    width: 300px;
+    border: solid;
+    border-radius: 15px;
+    border-style: none;
+
+
+
+}
+.twin-a-div{
+    text-align: center;
+    margin-bottom: 50px;
+
+}
+.first-a{
+    text-decoration: none;
+    font-size:21px ;
+    font-family:'sora-regular' ;
+    font-weight:400 ;
+    color:rgb(255, 255, 255) ;
+    padding-left: 35px;
+    padding-right:35px ;
+    padding-bottom:8px ;
+    padding-top:8px ;
+    border: solid;
+    border-color:rgb(65, 27, 102) ;
+    background-color: rgb(65, 27, 102);
+    border-radius: 24px;
+
+}
+.second-a{
+    text-decoration: none;
+    font-size:21px ;
+    font-family:'sora-regular' ;
+    font-weight:400 ;
+    color:rgb(65, 27, 102) ;
+        border-color:rgb(65, 27, 102) ;
+
+    padding-left: 60px;
+    padding-right:60px ;
+    padding-bottom:8px ;
+    padding-top:8px ;
+    border: solid;
+    background-color: white;
+    border-radius: 24px;
+
+
+}
+.h2-plc-activities{
+    text-align: center;
+     font-size:27px ;
+    font-family:'sora-semibold' ;
+    font-weight:500 ;
+        color:rgb(65, 27, 102) ;
+        padding-bottom: 30px;
+
+}
+.h2-roadmap{
+    text-align: center;
+    font-size: 27px;
+     font-family:'sora-semibold' ;
+    font-weight:500 ;
+        color:rgb(65, 27, 102) ;
+        padding-top: 60px;
+
+}
+
+.roadmap-img-div{
+    display: flex;
+    justify-content: center;
+}
+.section-a-plc{
+    margin-bottom: 120px;
+    margin-top: 75px;
+}
